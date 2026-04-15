@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DinoClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca1e3cbd8f4e38b3ba945462c6ac21512c73ef9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("DinoClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DinoClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
